@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULTIMA | The Ultimate Software</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}body{font-family:'Inter','Segoe UI',sans-serif;background:#000;color:#fff;overflow-x:hidden;cursor:default}::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#0a0a0f}::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#8a2be2,#ff006e);border-radius:10px}.particles{position:fixed;top:0;left:0;width:100%;height:100%;z-index:1;pointer-events:none}.particle{position:absolute;width:3px;height:3px;background:#8a2be2;border-radius:50%;opacity:0;animation:float-particle linear infinite}.particle:nth-child(2n){background:#ff006e}.particle:nth-child(3n){background:#4361ee}@keyframes float-particle{0%{transform:translateY(100vh) translateX(0) scale(0);opacity:0}10%{opacity:.8}90%{opacity:.8}100%{transform:translateY(-100vh) translateX(var(--drift)) scale(1);opacity:0}}.bg-animated{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;background:#000}.gradient-sphere{position:absolute;border-radius:50%;filter:blur(120px);opacity:.4;animation:morph 15s ease-in-out infinite}.sphere-1{top:10%;left:10%;width:600px;height:600px;background:radial-gradient(circle,#8a2be2,transparent);animation-delay:0s}.sphere-2{top:40%;right:5%;width:700px;height:700px;background:radial-gradient(circle,#ff006e,transparent);animation-delay:3s}.sphere-3{bottom:5%;left:30%;width:500px;height:500px;background:radial-gradient(circle,#4361ee,transparent);animation-delay:6s}@keyframes morph{0%,100%{transform:translate(0,0) scale(1);border-radius:50%}25%{transform:translate(30px,-30px) scale(1.1);border-radius:40% 60% 60% 40%}50%{transform:translate(-20px,20px) scale(.95);border-radius:60% 40% 40% 60%}75%{transform:translate(20px,30px) scale(1.05);border-radius:45% 55% 55% 45%}}.grid-animated{position:fixed;top:0;left:0;width:100%;height:100%;z-index:2;background-image:linear-gradient(rgba(138,43,226,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(138,43,226,.08) 1px,transparent 1px);background-size:80px 80px;animation:grid-flow 20s linear infinite;pointer-events:none}@keyframes grid-flow{0%{transform:translate(0,0)}100%{transform:translate(80px,80px)}}.scan-line{position:fixed;top:0;left:0;width:100%;height:2px;background:linear-gradient(90deg,transparent,#8a2be2,transparent);z-index:3;animation:scan 4s linear infinite;pointer-events:none;opacity:.3}@keyframes scan{0%{transform:translateY(0)}100%{transform:translateY(100vh)}}nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:25px 60px;display:flex;justify-content:space-between;align-items:center;backdrop-filter:blur(20px) saturate(180%);background:rgba(10,10,15,.7);border-bottom:1px solid rgba(138,43,226,.15);transition:all .3s}nav.scrolled{padding:18px 60px;background:rgba(10,10,15,.9)}.logo{font-size:28px;font-weight:900;background:linear-gradient(135deg,#ff006e,#8a2be2,#4361ee);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:4px;text-transform:uppercase;position:relative;animation:glow-pulse 3s ease-in-out infinite}@keyframes glow-pulse{0%,100%{filter:drop-shadow(0 0 8px rgba(138,43,226,.6))}50%{filter:drop-shadow(0 0 15px rgba(138,43,226,1))}}.nav-menu{display:flex;gap:40px;list-style:none;align-items:center}.nav-link{color:#999;text-decoration:none;font-size:14px;font-weight:600;transition:all .3s;letter-spacing:1px;position:relative;text-transform:uppercase}.nav-link::before{content:'';position:absolute;bottom:-5px;left:50%;width:0;height:2px;background:linear-gradient(90deg,#ff006e,#8a2be2);transform:translateX(-50%);transition:width .3s}.nav-link:hover{color:#fff}.nav-link:hover::before{width:100%}.discord-btn{padding:12px 28px;background:linear-gradient(135deg,#5865f2,#7289da);border-radius:10px;color:#fff!important;font-weight:700;transition:all .4s;box-shadow:0 5px 20px rgba(88,101,242,.3);position:relative;overflow:hidden}.discord-btn::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);transition:left .6s}.discord-btn:hover::before{left:100%}.discord-btn:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(88,101,242,.5)}.hero{position:relative;z-index:10;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:120px 40px 80px;text-align:center}.badge{display:inline-flex;align-items:center;gap:10px;padding:12px 28px;background:rgba(138,43,226,.12);border:1px solid rgba(138,43,226,.3);border-radius:50px;font-size:13px;color:#b8b8ff;margin-bottom:50px;font-weight:600;letter-spacing:1px;opacity:0;animation:fade-in-down 1s ease .2s forwards;position:relative;overflow:hidden}.badge::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:linear-gradient(45deg,transparent,rgba(138,43,226,.1),transparent);animation:shine 3s linear infinite}@keyframes shine{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}@keyframes fade-in-down{to{opacity:1;transform:translateY(0)}}.hero h1{font-size:clamp(60px,12vw,120px);font-weight:900;margin-bottom:30px;background:linear-gradient(135deg,#fff 0%,#8a2be2 50%,#ff006e 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-4px;line-height:1;opacity:0;animation:fade-in-up 1s ease .4s forwards;text-shadow:0 0 80px rgba(138,43,226,.5);position:relative}@keyframes fade-in-up{to{opacity:1;transform:translateY(0)}}.glitch{position:relative}.glitch::before,.glitch::after{content:attr(data-text);position:absolute;top:0;left:0;width:100%;height:100%;opacity:.8}.glitch::before{animation:glitch-1 2.5s infinite;color:#ff006e;z-index:-1}.glitch::after{animation:glitch-2 2.5s infinite;color:#4361ee;z-index:-2}@keyframes glitch-1{0%,100%{transform:translate(0)}20%{transform:translate(-2px,2px)}40%{transform:translate(-2px,-2px)}60%{transform:translate(2px,2px)}80%{transform:translate(2px,-2px)}}@keyframes glitch-2{0%,100%{transform:translate(0)}20%{transform:translate(2px,-2px)}40%{transform:translate(2px,2px)}60%{transform:translate(-2px,-2px)}80%{transform:translate(-2px,2px)}}.hero-desc{font-size:clamp(18px,2.5vw,22px);color:#999;max-width:650px;margin:0 auto 70px;line-height:1.8;opacity:0;animation:fade-in-up 1s ease .6s forwards;font-weight:400}.cta-area{display:flex;gap:25px;align-items:center;flex-wrap:wrap;justify-content:center;opacity:0;animation:fade-in-up 1s ease .8s forwards}.btn-download{display:inline-flex;align-items:center;gap:14px;padding:22px 50px;font-size:18px;font-weight:700;color:#fff;background:linear-gradient(135deg,#ff006e,#8a2be2);border:none;border-radius:14px;cursor:pointer;text-decoration:none;transition:all .4s;box-shadow:0 10px 40px rgba(138,43,226,.4);position:relative;overflow:hidden;text-transform:uppercase;letter-spacing:1px}.btn-download::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);transition:left .6s}.btn-download:hover::before{left:100%}.btn-download:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 15px 50px rgba(138,43,226,.6)}.btn-download:active{transform:translateY(-2px) scale(.98)}.download-icon{font-size:24px;animation:bounce 2s ease-in-out infinite}@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}.version-text{margin-top:40px;font-size:14px;color:#666;opacity:0;animation:fade-in-up 1s ease 1s forwards;font-weight:500}.features-wrap{position:relative;z-index:10;padding:140px 40px;max-width:1400px;margin:0 auto}.section-header{text-align:center;margin-bottom:100px}.section-header h2{font-size:clamp(36px,6vw,56px);font-weight:900;margin-bottom:20px;background:linear-gradient(135deg,#fff,#8a2be2);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-2px}.section-header p{color:#888;font-size:20px;font-weight:400}.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:35px}.feature-box{padding:50px;background:rgba(255,255,255,.03);border:1px solid rgba(138,43,226,.1);border-radius:24px;backdrop-filter:blur(10px);transition:all .5s;position:relative;overflow:hidden;opacity:0;animation:fade-in-up 1s ease forwards}.feature-box:nth-child(1){animation-delay:1.2s}.feature-box:nth-child(2){animation-delay:1.4s}.feature-box:nth-child(3){animation-delay:1.6s}.feature-box::before{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,rgba(138,43,226,.1),transparent);opacity:0;transition:opacity .5s}.feature-box:hover::before{opacity:1}.feature-box:hover{background:rgba(255,255,255,.06);border-color:rgba(138,43,226,.3);transform:translateY(-10px);box-shadow:0 25px 50px rgba(138,43,226,.2)}.feature-emoji{font-size:56px;margin-bottom:28px;display:block;filter:drop-shadow(0 0 20px rgba(138,43,226,.6));transition:transform .5s}.feature-box:hover .feature-emoji{transform:scale(1.1) rotate(5deg)}.feature-box h3{font-size:24px;margin-bottom:14px;color:#fff;font-weight:800;letter-spacing:-.5px}.feature-box p{font-size:16px;color:#aaa;line-height:1.7;font-weight:400}footer{position:relative;z-index:10;padding:60px 40px;text-align:center;border-top:1px solid rgba(138,43,226,.1);backdrop-filter:blur(20px);background:rgba(10,10,15,.8)}.footer-links{display:flex;justify-content:center;gap:50px;margin-bottom:35px;flex-wrap:wrap}.footer-links a{color:#777;text-decoration:none;font-size:15px;transition:all .3s;font-weight:600;letter-spacing:.5px;text-transform:uppercase}.footer-links a:hover{color:#8a2be2;transform:translateY(-2px)}.copyright{color:#555;font-size:14px;font-weight:500;letter-spacing:.5px}@media(max-width:768px){nav{padding:20px 25px;flex-direction:column;gap:20px}.nav-menu{flex-direction:column;gap:15px;width:100%}.hero{padding:100px 20px 60px}.cta-area{flex-direction:column;width:100%}.btn-download{width:100%;justify-content:center}.features-grid{grid-template-columns:1fr}.feature-box{padding:35px}}
+    </style>
+</head>
+<body>
+    <div class="bg-animated">
+        <div class="gradient-sphere sphere-1"></div>
+        <div class="gradient-sphere sphere-2"></div>
+        <div class="gradient-sphere sphere-3"></div>
+    </div>
+    <div class="grid-animated"></div>
+    <div class="scan-line"></div>
+    <div class="particles" id="particles"></div>
+
+    <nav id="navbar">
+        <div class="logo">ULTIMA</div>
+        <ul class="nav-menu">
+            <li><a href="#features" class="nav-link">Features</a></li>
+            <li><a href="#download" class="nav-link">Download</a></li>
+            <li><a href="#docs" class="nav-link">Docs</a></li>
+            <li><a href="#support" class="nav-link">Support</a></li>
+            <li><a href="https://discord.gg/uqpfNzKHB2" class="discord-btn" target="_blank">Discord</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+
+        
+        <h1 class="glitch" data-text="ULTIMA">ULTIMA</h1>
+        
+        <p class="hero-desc">
+            Die ultimative Software-Lösung für Windows, macOS und Linux. Schnell, sicher und einfach zu bedienen.
+        </p>
+
+        <div class="cta-area" id="download">
+            <a href="Ultima V5.exe" class="btn-download" download>
+                <span class="download-icon">⬇</span>
+                <span>Jetzt Herunterladen</span>
+            </a>
+        </div>
+
+        <div class="version-text">Version 5.0 • Windows, macOS & Linux • Entwickler: Sweatzy & Claudius</div>
+    </section>
+
+    <section class="features-wrap" id="features">
+        <div class="section-header">
+            <h2>Leistungsstarke Features</h2>
+            <p>Alles, was du brauchst, in einem Tool</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-box">
+                <span class="feature-emoji">🎮</span>
+                <h3>Macros</h3>
+                <p>Be faster than the others with our advanced macro system</p>
+            </div>
+
+            <div class="feature-box">
+                <span class="feature-emoji">🎯</span>
+                <h3>Custom Crosshair</h3>
+                <p>Find your perfect Crosshair with unlimited customization</p>
+            </div>
+
+            <div class="feature-box">
+                <span class="feature-emoji">🖼️</span>
+                <h3>Make More Overlays</h3>
+                <p>Create Custom Overlays with our powerful overlay engine</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#docs">Dokumentation</a>
+            <a href="#support">Support</a>
+            <a href="#features">Features</a>
+        </div>
+        <div class="copyright">© 2026 ULTIMA. ALLE RECHTE VORBEHALTEN.</div>
+    </footer>
+
+    <script>
+        (function(){const z=document.getElementById('particles');for(let i=0;i<50;i++){const p=document.createElement('div');p.className='particle';p.style.left=Math.random()*100+'%';p.style.animationDuration=(Math.random()*10+10)+'s';p.style.animationDelay=Math.random()*5+'s';p.style.setProperty('--drift',(Math.random()*200-100)+'px');z.appendChild(p)}const n=document.getElementById('navbar');window.addEventListener('scroll',()=>{n.classList.toggle('scrolled',window.scrollY>50)});document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();const t=a.getAttribute('href').substring(1);const el=document.getElementById(t);if(el){el.scrollIntoView({behavior:'smooth',block:'start'})}})});const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)'}})},{threshold:.1});document.querySelectorAll('.feature-box').forEach(f=>{f.style.opacity='0';f.style.transform='translateY(30px)';obs.observe(f)})})();
+    </script>
+</body>
+</html>
